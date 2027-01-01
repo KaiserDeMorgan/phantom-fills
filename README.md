@@ -75,7 +75,3 @@ This list is not a full review yet.
 - [Dahlström, Hagströmer and Nordén (2024)](https://econpapers.repec.org/RePEc:bla:finrev:v:59:y:2024:i:1:p:181-201) study why traders cancel. Their [2017 draft](https://efmaefm.org/0EFMAMEETINGS/EFMA%20ANNUAL%20MEETINGS/2017-Athens/papers/EFMA2017_0169_fullpaper.pdf) reports that orders with more volume behind them cancel less.
 - [Cheung and co-authors (2026)](https://arxiv.org/abs/2612.12087) simulate fills on Nasdaq data, assuming no market impact.
 - [Danait, Zamora and Boier (2026)](https://arxiv.org/abs/2609.13597) ask how fills depend on which waiting orders cancelled, when the data show only totals.
-
-## Who wrote what
-
-An AI assistant (Claude) wrote the first version of `queuelab/`, its tests, the study design and this README. My part is to rewrite the C++ myself in `src/`, run the measurement on real data and write the note. I will update this section as that work replaces the starter code.
