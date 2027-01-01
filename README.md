@@ -1,6 +1,6 @@
 # Phantom Fills
 
-Inspired by Chiarandini's [microstructure](https://github.com/Chiarandini/microstructure) project 
+Inspired by Chiarandini's [microstructure](https://github.com/Chiarandini/microstructure) project \
 **How wrong could a backtest's fills be?**
 
 Many trading strategies wait in line. They post a buy or sell order at a price and hope someone trades with it. To test one, you replay a recorded day, drop in a pretend order, and see whether it would have been filled.
